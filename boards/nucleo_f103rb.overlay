@@ -1,0 +1,13 @@
+
+/ {
+	zephyr,user {
+		/* Node labeled adc1's channel 0 corresponds to PA0 on Nucleo F103RB */
+		io-channels = <&adc1 0>;
+	};
+};
+
+&adc1 {
+	status = "okay";
+	pinctrl-0 = <&adc1_in0_pa0>;
+	pinctrl-names = "default";
+};
